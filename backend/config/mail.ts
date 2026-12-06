@@ -1,0 +1,1 @@
+// Nodemailer OTP email setup
